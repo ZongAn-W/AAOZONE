@@ -1,0 +1,16 @@
+﻿item,value
+o3_shape,"(6480, 36, 72)"
+lat_count,36
+time_count,6480
+ls_min,0.05130071938037872
+ls_max,359.98724365234375
+o3_min,1.1391539089800062e-07
+o3_max,113.1503677368164
+temperature_percentile_1,131.88270568847656
+temperature_percentile_99,205.7898927307129
+solar_percentile_1,326.66608764648436
+solar_percentile_99,995.6847424316406
+conditional_sample_count,695078
+conditional_T_range,165.0-178.0
+conditional_S_range,510.0-715.0
+conditional_W_range,19.0-41.0

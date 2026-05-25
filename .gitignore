@@ -19,6 +19,8 @@ ENV/
 # IDEs
 .vscode/
 .idea/
+.vs/
+.claude/
 
 # Python test / lint
 .pytest_cache/
@@ -31,6 +33,12 @@ ENV/
 
 # Data and large files (do not commit datasets or model binaries)
 Dataset/
+data/
+*.nc
+*.nc4
+*.cdf
+*.hdf
+*.hdf5
 
 # Model weights and artifacts
 *.pt
@@ -38,10 +46,19 @@ Dataset/
 *.h5
 *.ckpt
 *.model
+*.npy
+*.npz
 weights/
 checkpoints/
 runs/
 logs/
+
+# Training / experiment outputs
+models/训练结果/evaluations/
+models/训练结果/launcher_*
+models/训练过程/*.txt
+experiments/
+paper/
 
 # OS files
 .DS_Store
@@ -57,6 +74,13 @@ secrets.yml
 *.log
 *.tmp
 *.cache
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Generated local render/build outputs
+.codex_docx_render_check/
 
 # Optional: allow keeping a placeholder file if needed
 !Dataset/.gitkeep

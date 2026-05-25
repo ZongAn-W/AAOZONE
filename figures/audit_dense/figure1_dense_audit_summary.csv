@@ -1,0 +1,12 @@
+﻿item,value
+B_temperature_bins_per_branch,26
+B_valid_points_total,95
+C_solar_bins_per_branch,26
+C_valid_points_total,104
+D_ls_bin_width_deg,15.0
+D_valid_points,17
+conditional_sample_count,695078
+conditional_T_range,165.0-178.0
+conditional_S_range,510.0-715.0
+conditional_W_range,19.0-41.0
+note,All plotted points are bin medians from original data; no interpolation or smoothing.

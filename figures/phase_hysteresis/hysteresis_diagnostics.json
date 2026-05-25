@@ -1,0 +1,226 @@
+[
+  {
+    "planet": "Mars",
+    "region": "Global",
+    "env": "T",
+    "loop_area": 2.163909437696814,
+    "branch_gap": 1.2528317317087143
+  },
+  {
+    "planet": "Mars",
+    "region": "Global",
+    "env": "S",
+    "loop_area": 7.6256170183614085,
+    "branch_gap": 2.512675120008024
+  },
+  {
+    "planet": "Mars",
+    "region": "Global",
+    "env": "U",
+    "loop_area": 0.14786416466122887,
+    "branch_gap": 0.6270573477797342
+  },
+  {
+    "planet": "Mars",
+    "region": "Global",
+    "env": "V",
+    "loop_area": 0.8143499290338103,
+    "branch_gap": 1.0758360013705437
+  },
+  {
+    "planet": "Mars",
+    "region": "Equatorial",
+    "env": "T",
+    "loop_area": 1.5174317107779274,
+    "branch_gap": 0.38740682433412454
+  },
+  {
+    "planet": "Mars",
+    "region": "Equatorial",
+    "env": "S",
+    "loop_area": 5.672520205355468,
+    "branch_gap": 2.2004285025582817
+  },
+  {
+    "planet": "Mars",
+    "region": "Equatorial",
+    "env": "U",
+    "loop_area": 2.53106803915885,
+    "branch_gap": 1.131352547186961
+  },
+  {
+    "planet": "Mars",
+    "region": "Equatorial",
+    "env": "V",
+    "loop_area": 0.62015679488578,
+    "branch_gap": 0.08334072594281547
+  },
+  {
+    "planet": "Mars",
+    "region": "NH mid-lat",
+    "env": "T",
+    "loop_area": 3.964542295109961,
+    "branch_gap": 2.187992215044852
+  },
+  {
+    "planet": "Mars",
+    "region": "NH mid-lat",
+    "env": "S",
+    "loop_area": 0.7859747153915215,
+    "branch_gap": 0.89379383398954
+  },
+  {
+    "planet": "Mars",
+    "region": "NH mid-lat",
+    "env": "U",
+    "loop_area": 2.3323305217362247,
+    "branch_gap": NaN
+  },
+  {
+    "planet": "Mars",
+    "region": "NH mid-lat",
+    "env": "V",
+    "loop_area": 0.10081254415105312,
+    "branch_gap": 1.9702950109733897
+  },
+  {
+    "planet": "Mars",
+    "region": "SH mid-lat",
+    "env": "T",
+    "loop_area": 3.1506945390008596,
+    "branch_gap": 2.2079207426626906
+  },
+  {
+    "planet": "Mars",
+    "region": "SH mid-lat",
+    "env": "S",
+    "loop_area": 5.704404361938963,
+    "branch_gap": 2.012626908681129
+  },
+  {
+    "planet": "Mars",
+    "region": "SH mid-lat",
+    "env": "U",
+    "loop_area": 0.33207754969196657,
+    "branch_gap": 0.051168216633602465
+  },
+  {
+    "planet": "Mars",
+    "region": "SH mid-lat",
+    "env": "V",
+    "loop_area": 0.015006126346120752,
+    "branch_gap": 1.664455405434908
+  },
+  {
+    "planet": "Earth",
+    "region": "Global",
+    "env": "T",
+    "loop_area": 1.297634321478693,
+    "branch_gap": 0.6667583677335476
+  },
+  {
+    "planet": "Earth",
+    "region": "Global",
+    "env": "S",
+    "loop_area": 1.675034183406682,
+    "branch_gap": 0.6732060138337072
+  },
+  {
+    "planet": "Earth",
+    "region": "Global",
+    "env": "U",
+    "loop_area": 0.6505921773864873,
+    "branch_gap": 0.5138314007935918
+  },
+  {
+    "planet": "Earth",
+    "region": "Global",
+    "env": "V",
+    "loop_area": 1.5924804090536906,
+    "branch_gap": 1.2843434367981488
+  },
+  {
+    "planet": "Earth",
+    "region": "Equatorial",
+    "env": "T",
+    "loop_area": 1.6189767101098935,
+    "branch_gap": 1.771024226319904
+  },
+  {
+    "planet": "Earth",
+    "region": "Equatorial",
+    "env": "S",
+    "loop_area": 0.04086694518623535,
+    "branch_gap": 1.3824782004471532
+  },
+  {
+    "planet": "Earth",
+    "region": "Equatorial",
+    "env": "U",
+    "loop_area": 4.03392166210088,
+    "branch_gap": 1.0313319551442086
+  },
+  {
+    "planet": "Earth",
+    "region": "Equatorial",
+    "env": "V",
+    "loop_area": 1.7089450108692503,
+    "branch_gap": 1.311610440136474
+  },
+  {
+    "planet": "Earth",
+    "region": "NH mid-lat",
+    "env": "T",
+    "loop_area": 5.368232090550583,
+    "branch_gap": 1.9649412397284458
+  },
+  {
+    "planet": "Earth",
+    "region": "NH mid-lat",
+    "env": "S",
+    "loop_area": 6.023229944773264,
+    "branch_gap": 2.0978999420811557
+  },
+  {
+    "planet": "Earth",
+    "region": "NH mid-lat",
+    "env": "U",
+    "loop_area": 3.3282677997006758,
+    "branch_gap": 1.8309825534513071
+  },
+  {
+    "planet": "Earth",
+    "region": "NH mid-lat",
+    "env": "V",
+    "loop_area": 3.6235916863166153,
+    "branch_gap": 1.7518271253073843
+  },
+  {
+    "planet": "Earth",
+    "region": "SH mid-lat",
+    "env": "T",
+    "loop_area": 2.0324168483766876,
+    "branch_gap": 0.6623542249375696
+  },
+  {
+    "planet": "Earth",
+    "region": "SH mid-lat",
+    "env": "S",
+    "loop_area": 5.651361608704022,
+    "branch_gap": 1.9800641458256973
+  },
+  {
+    "planet": "Earth",
+    "region": "SH mid-lat",
+    "env": "U",
+    "loop_area": 0.7807419637009101,
+    "branch_gap": 1.525685920026209
+  },
+  {
+    "planet": "Earth",
+    "region": "SH mid-lat",
+    "env": "V",
+    "loop_area": 1.4540505968485882,
+    "branch_gap": 1.6155682834453815
+  }
+]

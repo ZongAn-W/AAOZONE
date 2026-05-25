@@ -1,0 +1,43 @@
+{
+  "compare_module_path": "E:\\AAOzone\\特征消融实验\\训练模型\\predrnnv2_phasewarp_compare.py",
+  "raw_weight_path": "E:\\AAOzone\\models\\训练结果\\predrnnv2_raw_o3_uvst.pth",
+  "sphere_weight_path": "E:\\AAOzone\\models\\训练结果\\predrnnv2_phasewarp_o3_uvst.pth",
+  "window": 3,
+  "horizon": 3,
+  "batch_size": 16,
+  "total_test_samples": 1296,
+  "total_sample_lead_pairs": 3888,
+  "global_raw_mae": 0.7879659720297729,
+  "global_sphere_mae": 0.6170463207380946,
+  "global_mean_abs_error_reduction": 0.1709196512916783,
+  "global_relative_error_reduction_pct": 21.691247764341302,
+  "global_sphere_win_frequency_pct": 60.066824798049076,
+  "positive_gain_grid_fraction_pct": 97.80092592592592,
+  "majority_win_grid_fraction_pct": 97.02932098765432,
+  "per_lead": [
+    {
+      "lead_index": 0,
+      "raw_mae": 0.6332540512084961,
+      "sphere_mae": 0.4407621920108795,
+      "mean_abs_error_reduction": 0.19249188899993896,
+      "relative_error_reduction_pct": 27.77082061767578,
+      "sphere_win_frequency_pct": 61.913021087646484
+    },
+    {
+      "lead_index": 1,
+      "raw_mae": 0.7914557456970215,
+      "sphere_mae": 0.6290481686592102,
+      "mean_abs_error_reduction": 0.16240762174129486,
+      "relative_error_reduction_pct": 21.62163543701172,
+      "sphere_win_frequency_pct": 59.69036865234375
+    },
+    {
+      "lead_index": 2,
+      "raw_mae": 0.9391880631446838,
+      "sphere_mae": 0.7813286185264587,
+      "mean_abs_error_reduction": 0.1578594297170639,
+      "relative_error_reduction_pct": 19.335966110229492,
+      "sphere_win_frequency_pct": 58.597084045410156
+    }
+  ]
+}

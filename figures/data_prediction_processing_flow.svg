@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C95F3A"/>
+      <stop offset="50%" stop-color="#F2B84B"/>
+      <stop offset="100%" stop-color="#31B7A6"/>
+    </linearGradient>
+    <linearGradient id="panelGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F6EAD8"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#8B7766"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#B9A68A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="900" fill="#F3E7D3"/>
+  <rect x="0" y="0" width="1600" height="8" fill="url(#topBar)"/>
+  <circle cx="1430" cy="120" r="120" fill="#FFF9ED" fill-opacity="0.45"/>
+  <circle cx="1510" cy="760" r="140" fill="#FFF9ED" fill-opacity="0.28"/>
+  <circle cx="90" cy="790" r="80" fill="#EBD7BE" fill-opacity="0.55"/>
+
+  <g id="header">
+    <text x="70" y="92" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="56" font-weight="800" fill="#171A1F">数据预测处理流程</text>
+    <text x="70" y="130" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" fill="#8B7766">以 AAOzone / SPHERE 火星臭氧时空预测为例</text>
+    <rect x="1150" y="56" width="360" height="52" rx="16" fill="#171A1F"/>
+    <text x="1330" y="88" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="18" fill="#D8C7AD">config - align - phase-aware - forecast - evaluate</text>
+  </g>
+
+  <g id="mainPanel" filter="url(#shadow)">
+    <rect x="56" y="172" width="1488" height="446" rx="28" fill="url(#panelGlow)" stroke="#D8C7AD" stroke-width="1.4"/>
+  </g>
+
+  <g id="flowArrows" stroke="#8B7766" stroke-width="5" fill="none" marker-end="url(#arrow)">
+    <line x1="342" y1="328" x2="390" y2="328"/>
+    <line x1="616" y1="328" x2="664" y2="328"/>
+    <line x1="890" y1="328" x2="938" y2="328"/>
+    <line x1="1164" y1="328" x2="1212" y2="328"/>
+  </g>
+
+  <g id="stage1">
+    <rect x="90" y="236" width="244" height="186" rx="22" fill="#171A1F"/>
+    <circle cx="122" cy="268" r="18" fill="#F2B84B"/>
+    <text x="122" y="275" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#171A1F">1</text>
+    <text x="212" y="276" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="800" fill="#F2B84B">数据源</text>
+    <text x="114" y="316" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">OpenMars 臭氧柱浓度 O3</text>
+    <text x="114" y="347" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">MCD 环境变量 U / V / S / T</text>
+    <text x="114" y="378" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">季节相位 Ls 与全球格点场</text>
+    <text x="114" y="404" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#D8C7AD">统一输入为多时间步的时空立方体</text>
+  </g>
+
+  <g id="stage2">
+    <rect x="364" y="236" width="244" height="186" rx="22" fill="#171A1F"/>
+    <circle cx="396" cy="268" r="18" fill="#31B7A6"/>
+    <text x="396" y="275" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#171A1F">2</text>
+    <text x="486" y="276" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="800" fill="#31B7A6">配置校验</text>
+    <text x="388" y="316" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">launcher JSON: dataset / model</text>
+    <text x="388" y="347" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">channels / frontend / run_id / tag</text>
+    <text x="388" y="378" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">window / horizon / epochs / paths</text>
+    <text x="388" y="404" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#D8C7AD">先做配置合法性检查，再进入训练或导出</text>
+  </g>
+
+  <g id="stage3">
+    <rect x="638" y="236" width="244" height="186" rx="22" fill="#171A1F"/>
+    <circle cx="670" cy="268" r="18" fill="#C95F3A"/>
+    <text x="670" y="275" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#171A1F">3</text>
+    <text x="760" y="276" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="800" fill="#C95F3A">对齐切窗</text>
+    <text x="662" y="316" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">load_aligned_cube 读取对齐数据</text>
+    <text x="662" y="347" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">按 O3 + 选定 UVST 通道组装输入</text>
+    <text x="662" y="378" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">按 window / horizon 生成序列样本</text>
+    <text x="662" y="404" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#D8C7AD">build_grid_dataloaders 输出 train / test loader</text>
+  </g>
+
+  <g id="stage4">
+    <rect x="912" y="236" width="244" height="186" rx="22" fill="#171A1F"/>
+    <circle cx="944" cy="268" r="18" fill="#F2B84B"/>
+    <text x="944" y="275" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#171A1F">4</text>
+    <text x="1034" y="276" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="800" fill="#F2B84B">双前端表征</text>
+    <rect x="932" y="301" width="92" height="76" rx="12" fill="#FFF9ED" fill-opacity="0.12" stroke="#D8C7AD" stroke-width="1"/>
+    <text x="978" y="329" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFF9ED">Raw</text>
+    <text x="978" y="351" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12.5" fill="#D8C7AD">直接输入历史</text>
+    <text x="978" y="368" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12.5" fill="#D8C7AD">O3 + 环境变量</text>
+    <rect x="1042" y="301" width="94" height="76" rx="12" fill="#31B7A6" fill-opacity="0.18" stroke="#31B7A6" stroke-width="1.2"/>
+    <text x="1089" y="329" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="21" font-weight="800" fill="#31B7A6">SPHERE</text>
+    <text x="1089" y="351" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12.5" fill="#D8C7AD">Ls 相位调制</text>
+    <text x="1089" y="368" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12.5" fill="#D8C7AD">季节基线校正</text>
+    <text x="1034" y="404" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#D8C7AD">同一预测主干下做 Raw / SPHERE 受控对照</text>
+  </g>
+
+  <g id="stage5">
+    <rect x="1186" y="236" width="244" height="186" rx="22" fill="#171A1F"/>
+    <circle cx="1218" cy="268" r="18" fill="#31B7A6"/>
+    <text x="1218" y="275" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#171A1F">5</text>
+    <text x="1308" y="276" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="800" fill="#31B7A6">预测与评估</text>
+    <text x="1210" y="316" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">PredRNNv2Forecaster 训练 / 推理</text>
+    <text x="1210" y="347" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">train_and_evaluate 计算误差</text>
+    <text x="1210" y="378" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#FFF9ED">RMSE / MAE / R² / SMAPE</text>
+    <text x="1210" y="404" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#D8C7AD">支持 prediction compare 导出与结果对比图</text>
+  </g>
+
+  <g id="panelNotes">
+    <line x1="94" y1="458" x2="1506" y2="458" stroke="#D8C7AD" stroke-width="1.2"/>
+    <text x="102" y="498" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="800" fill="#171A1F">处理逻辑</text>
+    <text x="102" y="532" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#8B7766">先把异构时空数据统一到可训练的时序样本，再通过 Raw 与 SPHERE 两条前端进入同一预测主干，最终输出误差指标、权重文件和预测结果文件。</text>
+    <text x="102" y="572" font-family="Consolas, Courier New, monospace" font-size="17" fill="#8B7766">app/sample_config_predrnnv2.json   |   app/config_validation.py   |   app/runners/mars_predrnnv2.py   |   app/export_prediction_for_run.py</text>
+  </g>
+
+  <g id="artifactPanel" filter="url(#shadow)">
+    <rect x="70" y="654" width="1460" height="174" rx="24" fill="#171A1F"/>
+    <text x="108" y="700" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="800" fill="#FFF9ED">结果资产闭环</text>
+    <text x="108" y="731" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#D8C7AD">同一条流程会把训练、评估、导出和记录管理连成一个可复现闭环。</text>
+
+    <rect x="102" y="752" width="304" height="54" rx="14" fill="#FFF9ED" fill-opacity="0.10" stroke="#D8C7AD" stroke-width="1"/>
+    <text x="254" y="785" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#FFF9ED">weights / checkpoints</text>
+
+    <rect x="444" y="752" width="304" height="54" rx="14" fill="#FFF9ED" fill-opacity="0.10" stroke="#D8C7AD" stroke-width="1"/>
+    <text x="596" y="785" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#FFF9ED">logs / summary.txt / metrics</text>
+
+    <rect x="786" y="752" width="304" height="54" rx="14" fill="#FFF9ED" fill-opacity="0.10" stroke="#D8C7AD" stroke-width="1"/>
+    <text x="938" y="785" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#FFF9ED">training_registry.json</text>
+
+    <rect x="1128" y="752" width="364" height="54" rx="14" fill="#31B7A6"/>
+    <text x="1310" y="785" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#171A1F">prediction NPZ + compare plot</text>
+  </g>
+
+  <g id="loopArrow">
+    <path d="M 1310 654 C 1310 612, 1184 606, 982 606 C 628 606, 388 608, 226 608 C 118 608, 96 556, 116 514" fill="none" stroke="#31B7A6" stroke-width="4.5" stroke-dasharray="10 9" marker-end="url(#arrow)"/>
+    <text x="794" y="632" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#8B7766">结果回流到配置、记录与后续预测导出，形成持续迭代的实验闭环</text>
+  </g>
+
+  <g id="footer">
+    <text x="70" y="872" font-family="Consolas, Courier New, monospace" font-size="14" fill="#8B7766">AAOzone SPHERE Trainer workflow diagram</text>
+    <text x="1530" y="872" text-anchor="end" font-family="Consolas, Courier New, monospace" font-size="14" fill="#8B7766">2026-05-23</text>
+  </g>
+</svg>

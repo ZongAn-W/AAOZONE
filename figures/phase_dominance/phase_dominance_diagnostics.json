@@ -1,0 +1,43 @@
+{
+  "harmonics": 2,
+  "mars": {
+    "time_steps": 6480,
+    "grid": [
+      36,
+      72
+    ],
+    "cycles": [
+      27,
+      28
+    ],
+    "median_phase_only_r2": 0.6459738761709939,
+    "mean_phase_only_r2": 0.6170765647935491,
+    "median_residual_fraction": 0.5950008890066288,
+    "phasewarp_metrics": {
+      "raw_rmse": 1.268226,
+      "phase_rmse": 1.040084,
+      "rmse_improve_pct": 17.989065040458094,
+      "r2_gain": 0.014705000000000079
+    }
+  },
+  "earth": {
+    "time_steps": 458,
+    "grid": [
+      31,
+      49
+    ],
+    "cycles": [
+      2020,
+      2021
+    ],
+    "median_phase_only_r2": 0.546858047968819,
+    "mean_phase_only_r2": 0.5536095388197548,
+    "median_residual_fraction": 0.6731581924266096,
+    "phasewarp_metrics": {
+      "raw_rmse": 17.406185150146484,
+      "phase_rmse": 17.108789443969727,
+      "rmse_improve_pct": 1.708563384862392,
+      "r2_gain": 0.004736428860435904
+    }
+  }
+}

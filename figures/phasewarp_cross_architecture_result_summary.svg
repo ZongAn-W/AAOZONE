@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1500" viewBox="0 0 2400 1500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="120" y="112" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#263238">Cross-Architecture Controlled Comparison</text>
+<text x="122" y="164" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#667085">Relative RMSE improvement after adding PhaseWarp to each forecasting backbone</text>
+<rect x="1690" y="70" width="250" height="50" rx="14" fill="#fff1e8" stroke="#e9b69f" stroke-width="2"/>
+<text x="1710" y="104" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#c85a32">19 / 20 improved</text>
+<rect x="1956" y="70" width="230" height="50" rx="14" fill="#eef3f8" stroke="#b8c4d2" stroke-width="2"/>
+<text x="1976" y="104" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#6b7f99">1 boundary case</text>
+<line x1="830.0" y1="195" x2="830.0" y2="1295" stroke="#e7eaee" stroke-width="2"/>
+<text x="830.0" y="1332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#667085">-10%</text>
+<line x1="1137.5" y1="195" x2="1137.5" y2="1295" stroke="#e7eaee" stroke-width="2"/>
+<text x="1137.5" y="1332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#667085">0%</text>
+<line x1="1445.0" y1="195" x2="1445.0" y2="1295" stroke="#e7eaee" stroke-width="2"/>
+<text x="1445.0" y="1332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#667085">10%</text>
+<line x1="1752.5" y1="195" x2="1752.5" y2="1295" stroke="#e7eaee" stroke-width="2"/>
+<text x="1752.5" y="1332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#667085">20%</text>
+<line x1="2060.0" y1="195" x2="2060.0" y2="1295" stroke="#e7eaee" stroke-width="2"/>
+<text x="2060.0" y="1332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#667085">30%</text>
+<line x1="1137.5" y1="185" x2="1137.5" y2="1305" stroke="#9aa4b2" stroke-width="3"/>
+<text x="830" y="1380" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#667085">Relative RMSE improvement (%)</text>
+<text x="120" y="245" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#6b7f99">TIME-SERIES MODELS</text>
+<line x1="120" y1="255" x2="2060" y2="255" stroke="#edf0f3" stroke-width="2"/>
+<text x="390" y="297" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">Pyraformer</text>
+<rect x="1137.5" y="285" width="646.1" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1783.6" cy="295.5" r="8" fill="#c85a32"/>
+<text x="1797.6" y="296" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+21.01%</text>
+<text x="390" y="345" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">NHITS</text>
+<rect x="1137.5" y="333" width="494.2" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1631.7" cy="343.5" r="8" fill="#c85a32"/>
+<text x="1645.7" y="344" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+16.07%</text>
+<text x="390" y="393" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">Autoformer</text>
+<rect x="1137.5" y="381" width="473.2" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1610.7" cy="391.5" r="8" fill="#c85a32"/>
+<text x="1624.7" y="392" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+15.39%</text>
+<text x="390" y="441" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">NBEATS</text>
+<rect x="1137.5" y="429" width="468.9" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1606.4" cy="439.5" r="8" fill="#c85a32"/>
+<text x="1620.4" y="440" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+15.25%</text>
+<text x="390" y="489" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">Informer</text>
+<rect x="1137.5" y="477" width="373.0" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1510.5" cy="487.5" r="8" fill="#c85a32"/>
+<text x="1524.5" y="488" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+12.13%</text>
+<text x="390" y="537" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">DLinear</text>
+<rect x="1137.5" y="525" width="361.3" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1498.8" cy="535.5" r="8" fill="#c85a32"/>
+<text x="1512.8" y="536" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+11.75%</text>
+<text x="390" y="585" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">TimeMixer</text>
+<rect x="1137.5" y="573" width="337.6" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1475.1" cy="583.5" r="8" fill="#c85a32"/>
+<text x="1489.1" y="584" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+10.98%</text>
+<text x="390" y="633" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">ETSformer</text>
+<rect x="1137.5" y="621" width="325.3" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1462.8" cy="631.5" r="8" fill="#c85a32"/>
+<text x="1476.8" y="632" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+10.58%</text>
+<text x="390" y="681" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">TSMixer</text>
+<rect x="1137.5" y="669" width="248.2" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1385.7" cy="679.5" r="8" fill="#c85a32"/>
+<text x="1399.7" y="680" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+8.07%</text>
+<text x="390" y="729" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">TimeXer</text>
+<rect x="1137.5" y="717" width="155.0" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1292.5" cy="727.5" r="8" fill="#c85a32"/>
+<text x="1306.5" y="728" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+5.04%</text>
+<text x="390" y="777" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">FEDformer</text>
+<rect x="1137.5" y="765" width="97.2" height="21" rx="8" fill="#f0b49b"/>
+<circle cx="1234.7" cy="775.5" r="8" fill="#f0b49b"/>
+<text x="1248.7" y="776" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#f0b49b">+3.16%</text>
+<text x="390" y="825" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">Crossformer</text>
+<rect x="1137.5" y="813" width="92.2" height="21" rx="8" fill="#f0b49b"/>
+<circle cx="1229.8" cy="823.5" r="8" fill="#f0b49b"/>
+<text x="1243.8" y="824" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#f0b49b">+3.00%</text>
+<text x="390" y="873" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">iTransformer</text>
+<rect x="1137.5" y="861" width="43.4" height="21" rx="8" fill="#f0b49b"/>
+<circle cx="1180.9" cy="871.5" r="8" fill="#f0b49b"/>
+<text x="1194.9" y="872" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#f0b49b">+1.41%</text>
+<text x="390" y="921" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">PatchTST</text>
+<rect x="897.3" y="909" width="240.2" height="21" rx="8" fill="#6b7f99"/>
+<circle cx="897.3" cy="919.5" r="8" fill="#6b7f99"/>
+<text x="883.3" y="920" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#6b7f99">-7.81%</text>
+<text x="120" y="1012" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">SPATIOTEMPORAL MODELS</text>
+<line x1="120" y1="1022" x2="2060" y2="1022" stroke="#edf0f3" stroke-width="2"/>
+<text x="390" y="1064" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">ConvLSTM</text>
+<rect x="1137.5" y="1052" width="814.0" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1951.5" cy="1062.5" r="8" fill="#c85a32"/>
+<text x="1965.5" y="1063" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+26.47%</text>
+<text x="390" y="1112" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">PredRNNv2</text>
+<rect x="1137.5" y="1100" width="493.8" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1631.3" cy="1110.5" r="8" fill="#c85a32"/>
+<text x="1645.3" y="1111" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+16.06%</text>
+<text x="390" y="1160" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">MAU</text>
+<rect x="1137.5" y="1148" width="362.8" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1500.3" cy="1158.5" r="8" fill="#c85a32"/>
+<text x="1514.3" y="1159" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+11.80%</text>
+<text x="390" y="1208" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">PredRNNPP</text>
+<rect x="1137.5" y="1196" width="282.9" height="21" rx="8" fill="#c85a32"/>
+<circle cx="1420.4" cy="1206.5" r="8" fill="#c85a32"/>
+<text x="1434.4" y="1207" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#c85a32">+9.20%</text>
+<text x="390" y="1256" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">Earthformer</text>
+<rect x="1137.5" y="1244" width="73.2" height="21" rx="8" fill="#f0b49b"/>
+<circle cx="1210.7" cy="1254.5" r="8" fill="#f0b49b"/>
+<text x="1224.7" y="1255" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#f0b49b">+2.38%</text>
+<text x="390" y="1304" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#263238">SimVP</text>
+<rect x="1137.5" y="1292" width="67.3" height="21" rx="8" fill="#f0b49b"/>
+<circle cx="1204.8" cy="1302.5" r="8" fill="#f0b49b"/>
+<text x="1218.8" y="1303" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#f0b49b">+2.19%</text>
+<text x="120" y="1452" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#667085">Data source: manuscript Table 4a-4b; bar length equals reported RMSE improvement rate.</text>
+</svg>
