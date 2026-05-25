@@ -81,6 +81,7 @@ secrets.yml
 
 # Generated local render/build outputs
 .codex_docx_render_check/
+martian_ozone_forecasting_cn_manuscript.docx
 
 # Optional: allow keeping a placeholder file if needed
 !Dataset/.gitkeep
